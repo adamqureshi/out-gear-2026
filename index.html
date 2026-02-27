@@ -1,0 +1,410 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>OUT Gear — Tesla Accessories, Curated</title>
+  <meta name="description" content="OUT Gear curates best-selling Tesla accessories from trusted brands. Brands keep checkout and fulfillment — we send qualified Tesla owners and earn a commission on sales we refer." />
+  <meta name="robots" content="index,follow" />
+  <meta name="theme-color" content="#111111" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="OUT Gear — Tesla Accessories, Curated" />
+  <meta property="og:description" content="A simple accessory finder for Tesla owners — and a partner program for accessory brands. You keep checkout. We drive buyers." />
+  <meta property="og:type" content="website" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="topbar">
+    <div class="wrap topbar__inner">
+      <a class="brand" href="#" aria-label="OUT Gear">
+        <span class="brand__mark">OUT</span>
+        <span class="brand__name">Only Used Tesla</span>
+      </a>
+
+      <nav class="topnav" aria-label="Primary">
+        <a href="https://onlyusedtesla.com" target="_blank" rel="noopener">Home</a>
+        <a href="https://onlyusedtesla.com" target="_blank" rel="noopener">Shop</a>
+        <a href="https://onlyusedtesla.com" target="_blank" rel="noopener">Advertise</a>
+        <a href="https://onlyusedtesla.com" target="_blank" rel="noopener">OUT‑CHECK</a>
+        <a href="#shop" class="is-active">Accessories</a>
+        <a href="#sell">Partner</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <button class="menu-btn" id="menuBtn" aria-controls="drawer" aria-expanded="false">
+        <span class="menu-btn__icon" aria-hidden="true">☰</span>
+        <span class="menu-btn__label">Menu</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile drawer -->
+  <aside class="drawer" id="drawer" aria-hidden="true">
+    <div class="drawer__header">
+      <div class="drawer__title">Menu</div>
+      <button class="drawer__close" id="drawerClose" aria-label="Close menu">✕</button>
+    </div>
+
+    <div class="drawer__body">
+      <a href="https://onlyusedtesla.com" target="_blank" rel="noopener">Home</a>
+      <a href="https://onlyusedtesla.com" target="_blank" rel="noopener">Shop used Teslas</a>
+      <a href="https://onlyusedtesla.com" target="_blank" rel="noopener">Advertise your Tesla</a>
+      <a href="https://onlyusedtesla.com" target="_blank" rel="noopener">OUT‑CHECK report</a>
+      <a href="#shop">Accessories (coming soon)</a>
+      <a href="#sell">Sell on OUT Gear</a>
+      <a href="#contact">Contact</a>
+
+      <p class="muted small" style="margin-top:16px;">
+        Simple, mobile‑first nav for now. Keep it light while you validate partners + demand.
+      </p>
+    </div>
+  </aside>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="wrap hero__grid">
+        <div>
+          <p class="eyebrow">OUT Gear</p>
+          <h1>Sell (and find) Tesla accessories with less guesswork.</h1>
+          <p class="lead">
+            OUT Gear is a curated accessory finder for Tesla owners — powered by partner product feeds.
+            Brands keep checkout + fulfillment. We send qualified Tesla owners and earn a commission when you make a sale.
+          </p>
+
+          <div class="cta-row">
+            <a class="btn btn--primary" href="#sell">Become a launch partner</a>
+            <a class="btn btn--ghost" href="#shop">Browse categories</a>
+          </div>
+
+          <ul class="ticks">
+            <li>Best‑seller focus (starting with Model Y + Model 3)</li>
+            <li>Buy direct from brands (no inventory held by OUT)</li>
+            <li>Affiliate / referral tracking (links or coupon codes)</li>
+          </ul>
+        </div>
+
+        <div class="hero-card" role="presentation" aria-hidden="true">
+          <div class="hero-card__title">Launch plan</div>
+          <div class="hero-card__item">
+            <div class="k">Phase 1</div>
+            <div class="v">Partner sign‑ups + curated “best sellers” pages</div>
+          </div>
+          <div class="hero-card__item">
+            <div class="k">Phase 2</div>
+            <div class="v">Product feed listings + model/year fitment filters</div>
+          </div>
+          <div class="hero-card__item">
+            <div class="k">Phase 3</div>
+            <div class="v">Deals + community picks across your Facebook groups</div>
+          </div>
+          <div class="hero-card__note muted small">
+            You can ship Phase 1 as a single static landing page (this file).
+          </div>
+        </div>
+      </div>
+
+      <div class="wrap">
+        <a class="scroll" href="#sell" aria-label="Scroll to partner section">Scroll</a>
+      </div>
+    </section>
+
+    <!-- PARTNER SECTION -->
+    <section class="section" id="sell">
+      <div class="wrap">
+        <h2>Sell on OUT Gear (partners)</h2>
+        <p class="lead">
+          If you sell Tesla accessories, we can send you high‑intent buyers.
+          You keep checkout, payments, shipping, returns, and customer support.
+          OUT Gear stays lightweight: we curate, publish, and refer.
+        </p>
+
+        <div class="grid-3">
+          <div class="card">
+            <h3>1) Send a product feed</h3>
+            <p class="muted">
+              CSV, Google Merchant feed, Shopify feed, or a simple JSON endpoint.
+              Include price, availability, images, and a product URL we can deep‑link to.
+            </p>
+          </div>
+
+          <div class="card">
+            <h3>2) We publish + promote</h3>
+            <p class="muted">
+              We start with best‑seller pages for Model Y / Model 3 (plus Cybertruck),
+              then expand into categories like floor protection, storage, and camping.
+            </p>
+          </div>
+
+          <div class="card">
+            <h3>3) Track + pay commission</h3>
+            <p class="muted">
+              Use your affiliate platform if you have one, or we’ll track via a unique code / UTM parameters.
+              Pay monthly on verified, non‑returned orders.
+            </p>
+          </div>
+        </div>
+
+        <div class="callout">
+          <div class="callout__title">Recommended starter terms</div>
+          <ul>
+            <li><strong>Commission:</strong> 8–12% of net sales (exclude shipping + tax). Higher for high-margin categories.</li>
+            <li><strong>Cookie window:</strong> 30 days (or your standard affiliate window).</li>
+            <li><strong>Attribution:</strong> last click unless your program uses different rules.</li>
+            <li><strong>Payout:</strong> monthly after return window (e.g., 30–45 days).</li>
+          </ul>
+          <p class="muted small" style="margin:0;">
+            You can adjust by category (e.g., wheels/tires lower, interior accessories higher).
+          </p>
+        </div>
+
+        <div class="grid-2">
+          <div class="card">
+            <h3>What we need in your feed</h3>
+            <ul class="bullets">
+              <li>Product ID, title, price, availability</li>
+              <li>Product URL (landing page on your site)</li>
+              <li>Main image + (optional) additional images</li>
+              <li>Short description + category</li>
+              <li>Fitment tags (Model 3 / Highland, Model Y / Juniper, etc.)</li>
+              <li>Shipping regions (US/CA/etc.) + return policy link</li>
+            </ul>
+          </div>
+
+          <div class="card">
+            <h3>Tracking options (lowest-lift first)</h3>
+            <ol class="bullets">
+              <li><strong>Your existing affiliate program:</strong> Impact / ShareASale / Refersion / etc.</li>
+              <li><strong>Unique coupon code:</strong> e.g., <code>OUTGEAR10</code> with monthly order exports.</li>
+              <li><strong>UTM + click ID:</strong> we append <code>utm_source</code> + a click token; you share a monthly report.</li>
+            </ol>
+            <p class="muted small" style="margin-bottom:0;">
+              Start simple. You can upgrade tracking later once volume is proven.
+            </p>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3>Apply to be a launch partner</h3>
+          <p class="muted">
+            This form is static‑site friendly. Swap the <code>action</code> URL to Formspree / HubSpot / your preferred endpoint.
+            Or use the email link below.
+          </p>
+
+          <form class="form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+            <div class="form__row">
+              <label>
+                Company / brand name
+                <input name="company" type="text" placeholder="Example: Acme Floor Liners" required />
+              </label>
+
+              <label>
+                Website
+                <input name="website" type="url" placeholder="https://…" required />
+              </label>
+            </div>
+
+            <div class="form__row">
+              <label>
+                Contact email
+                <input name="email" type="email" placeholder="you@company.com" required />
+              </label>
+
+              <label>
+                Store platform
+                <select name="platform">
+                  <option>Shopify</option>
+                  <option>WooCommerce</option>
+                  <option>BigCommerce</option>
+                  <option>Amazon</option>
+                  <option>Other</option>
+                </select>
+              </label>
+            </div>
+
+            <label>
+              Product feed link (or “we can export CSV”)
+              <input name="feed" type="text" placeholder="Feed URL or notes" />
+            </label>
+
+            <label>
+              Do you have an affiliate program already?
+              <select name="affiliate_program">
+                <option value="yes">Yes — send the signup link</option>
+                <option value="no">No — we can start with a code/UTM</option>
+              </select>
+            </label>
+
+            <label>
+              Top products / categories you want featured
+              <textarea name="notes" rows="4" placeholder="Example: Model Y Juniper floor mats, center console organizers, roof racks…"></textarea>
+            </label>
+
+            <div class="cta-row">
+              <button class="btn btn--primary" type="submit">Submit partner request</button>
+              <a class="btn btn--ghost" href="mailto:hello@onlyusedtesla.com?subject=OUT%20Gear%20Partner%20Feed&body=Company%3A%0AWebsite%3A%0AEmail%3A%0AFeed%20URL%3A%0AAffiliate%20program%3A%0AProducts%20to%20feature%3A%0A">Email instead</a>
+            </div>
+
+            <p class="muted small" style="margin:0;">
+              By submitting, you agree we may list your products with outbound links to your store and track referrals for commission.
+            </p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- SHOPPER SECTION (no inventory yet) -->
+    <section class="section section--alt" id="shop">
+      <div class="wrap">
+        <h2>Browse accessories (coming soon)</h2>
+        <p class="lead">
+          We’ll start with the highest‑intent searches: Model Y accessories and Model 3 accessories,
+          plus “Highland” and “Juniper” fitment pages.
+        </p>
+
+        <div class="tags">
+          <span class="tag">Model Y accessories</span>
+          <span class="tag">Model 3 accessories</span>
+          <span class="tag">Model 3 Highland</span>
+          <span class="tag">Model Y Juniper</span>
+          <span class="tag">Cybertruck accessories</span>
+          <span class="tag">Camping / road trip</span>
+          <span class="tag">Roof racks</span>
+          <span class="tag">Phone + screen accessories</span>
+        </div>
+
+        <div class="grid-2">
+          <div class="card">
+            <h3>What we’ll publish first</h3>
+            <ul class="bullets">
+              <li>Best‑seller lists by model (Y / 3 / S / X / Cybertruck)</li>
+              <li>“Must‑have” pages (storage, protection, charging, camping)</li>
+              <li>Fitment notes (year + refresh where relevant)</li>
+              <li>Community picks (based on what Tesla owners actually buy)</li>
+            </ul>
+          </div>
+
+          <div class="card">
+            <h3>Want early access?</h3>
+            <p class="muted">
+              Drop your email and we’ll send the first “best sellers” pages when they go live.
+              (No spam — just launches + deals.)
+            </p>
+
+            <form class="form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+              <label>
+                Email
+                <input name="shopper_email" type="email" placeholder="you@email.com" required />
+              </label>
+
+              <label>
+                What do you drive?
+                <select name="vehicle">
+                  <option>Model Y</option>
+                  <option>Model 3</option>
+                  <option>Model S</option>
+                  <option>Model X</option>
+                  <option>Cybertruck</option>
+                </select>
+              </label>
+
+              <button class="btn btn--primary" type="submit">Notify me</button>
+
+              <p class="muted small" style="margin:0;">
+                We’ll add more filters once we have enough partner inventory to justify it.
+              </p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section" id="faq">
+      <div class="wrap">
+        <h2>FAQ</h2>
+
+        <div class="faq">
+          <details>
+            <summary>Do you take payments or hold inventory?</summary>
+            <p class="muted">
+              No. OUT Gear is a referral / affiliate storefront. You buy directly from the brand’s site.
+              Brands handle checkout, fulfillment, returns, and customer support.
+            </p>
+          </details>
+
+          <details>
+            <summary>How do commissions work?</summary>
+            <p class="muted">
+              Partners pay a percentage of verified, non‑returned sales we refer (typically monthly).
+              The exact rate can vary by category and margin.
+            </p>
+          </details>
+
+          <details>
+            <summary>Do you disclose affiliate relationships?</summary>
+            <p class="muted">
+              Yes — we’ll include an affiliate disclosure on pages where outbound purchase links are present.
+              (You should also provide any disclosure language you prefer.)
+            </p>
+          </details>
+
+          <details>
+            <summary>Can I join if I don’t have a product feed?</summary>
+            <p class="muted">
+              Yes. We can start with a short CSV export or even a manual “top products” list.
+              Once referrals are proven, you can invest in a proper feed.
+            </p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT / FOOTER -->
+    <footer class="footer" id="contact">
+      <div class="wrap footer__grid">
+        <div>
+          <div class="footer__brand">OUT Gear</div>
+          <p class="muted">
+            A lightweight accessory finder built by Only Used Tesla.
+          </p>
+        </div>
+
+        <div>
+          <div class="footer__title">Links</div>
+          <ul class="footer__links">
+            <li><a href="#sell">Partner program</a></li>
+            <li><a href="#shop">Browse categories</a></li>
+            <li><a href="https://onlyusedtesla.com" target="_blank" rel="noopener">OnlyUsedTesla.com</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer__title">Contact</div>
+          <p class="muted" style="margin-bottom:0;">
+            Email: <a href="mailto:hello@onlyusedtesla.com">hello@onlyusedtesla.com</a>
+            <br />
+            <span class="small">(Update to your preferred inbox.)</span>
+          </p>
+        </div>
+      </div>
+
+      <div class="wrap footer__fine">
+        <p class="small muted">
+          Affiliate disclosure: Some links may be affiliate links. If you buy, we may earn a commission at no extra cost to you.
+        </p>
+        <p class="small muted" style="margin-top:6px;">
+          © 2026 Only Used Tesla • Not affiliated with Tesla, Inc.
+        </p>
+      </div>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
